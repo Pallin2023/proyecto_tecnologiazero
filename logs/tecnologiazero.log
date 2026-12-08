@@ -1,0 +1,139 @@
+2026-12-07 20:03:54 INFO  [main] c.t.TecnologiaZeroApplication - Starting TecnologiaZeroApplication using Java 17.0.12 with PID 17968 (C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado\target\classes started by PaLLin in C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado)
+2026-12-07 20:03:54 INFO  [main] c.t.TecnologiaZeroApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:03:55 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07 20:03:55 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 113 ms. Found 5 JPA repository interfaces.
+2026-12-07 20:03:56 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-12-07 20:03:56 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:03:56 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-07 20:03:56 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-07 20:03:56 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2279 ms
+2026-12-07 20:03:57 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07 20:03:57 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-12-07 20:03:57 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-07 20:03:57 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07 20:03:57 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-07 20:03:58 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fe98084
+2026-12-07 20:03:58 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-07 20:03:58 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07 20:03:59 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07 20:03:59 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:04:00 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07 20:04:00 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 20:04:01 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-07 20:04:02 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-12-07 20:04:02 INFO  [main] c.t.TecnologiaZeroApplication - Started TecnologiaZeroApplication in 8.485 seconds (process running for 9.141)
+2026-12-07 20:04:04 INFO  [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07 20:04:04 INFO  [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-12-07 20:04:04 INFO  [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-12-07 20:04:12 INFO  [http-nio-8081-exec-10] c.t.controller.AlumnoController - Consultando la lista de alumnos
+2026-12-07 20:18:48 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:18:48 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:18:48 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:18:48 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-07 20:18:48 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-07 20:18:54 INFO  [main] c.t.TecnologiaZeroApplication - Starting TecnologiaZeroApplication using Java 17.0.12 with PID 11684 (C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado\target\classes started by PaLLin in C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado)
+2026-12-07 20:18:54 INFO  [main] c.t.TecnologiaZeroApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:18:55 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07 20:18:55 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 105 ms. Found 5 JPA repository interfaces.
+2026-12-07 20:18:56 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-12-07 20:18:56 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:18:56 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-07 20:18:56 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-07 20:18:56 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1985 ms
+2026-12-07 20:18:56 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07 20:18:56 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-12-07 20:18:56 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-07 20:18:57 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07 20:18:57 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-07 20:18:58 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2676d96a
+2026-12-07 20:18:58 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-07 20:18:58 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07 20:19:00 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07 20:19:00 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:19:01 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07 20:19:02 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 20:19:03 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-07 20:19:03 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-12-07 20:19:03 INFO  [main] c.t.TecnologiaZeroApplication - Started TecnologiaZeroApplication in 9.595 seconds (process running for 10.135)
+2026-12-07 20:20:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:21:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:22:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:23:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:24:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:25:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:26:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:27:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:28:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:29:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:30:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:31:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:32:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:33:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:34:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:35:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:36:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:37:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:38:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:39:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:40:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:41:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:42:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:42:56 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:42:56 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:42:56 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:42:56 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-07 20:42:56 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-07 20:52:49 INFO  [main] c.t.TecnologiaZeroApplication - Starting TecnologiaZeroApplication using Java 17.0.12 with PID 2236 (C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado\target\classes started by PaLLin in C:\Users\PaLLin\Desktop\utp\2026\Curso Integrador I Sistemas Software\TecnologiaZero_Mejorado)
+2026-12-07 20:52:50 INFO  [main] c.t.TecnologiaZeroApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 20:52:51 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07 20:52:51 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 90 ms. Found 5 JPA repository interfaces.
+2026-12-07 20:52:52 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-12-07 20:52:52 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 20:52:52 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-12-07 20:52:52 INFO  [main] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-12-07 20:52:52 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2416 ms
+2026-12-07 20:52:53 INFO  [main] o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07 20:52:53 INFO  [main] org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-12-07 20:52:53 INFO  [main] o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-07 20:52:54 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07 20:52:54 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-07 20:52:54 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2676d96a
+2026-12-07 20:52:54 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-07 20:52:55 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07 20:52:57 INFO  [main] o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07 20:52:57 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:52:58 WARN  [main] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07 20:52:58 INFO  [main] o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 20:52:59 INFO  [main] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-12-07 20:52:59 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-12-07 20:52:59 INFO  [main] c.t.TecnologiaZeroApplication - Started TecnologiaZeroApplication in 10.644 seconds (process running for 11.323)
+2026-12-07 20:53:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:54:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:55:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:56:00 INFO  [scheduling-1] c.t.service.MantenimientoProgramado - Tarea programada ejecutada: verificación del sistema completada
+2026-12-07 20:56:24 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 20:56:24 INFO  [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 20:56:24 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 20:56:24 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-07 20:56:24 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

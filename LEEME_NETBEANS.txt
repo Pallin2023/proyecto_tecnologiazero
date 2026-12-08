@@ -1,0 +1,75 @@
+TECNOLOGÍA ZERO — EJECUCIÓN EN APACHE NETBEANS
+
+REQUISITOS
+1. JDK 17.
+2. Apache NetBeans con soporte Maven.
+3. MySQL Server en funcionamiento.
+4. Conexión a internet para descargar las dependencias.
+
+CONFIGURACIÓN
+1. Abrir:
+   src/main/resources/application.properties
+
+2. Configurar la dirección, usuario y contraseña de MySQL:
+   spring.datasource.url
+   spring.datasource.username
+   spring.datasource.password
+
+3. El puerto web configurado es:
+   server.port=8081
+
+ABRIR Y EJECUTAR
+1. Descomprimir el proyecto.
+2. Abrir Apache NetBeans.
+3. Seleccionar File > Open Project.
+4. Elegir la carpeta que contiene pom.xml.
+5. Esperar a que Maven descargue las dependencias.
+6. Ejecutar la clase:
+   com.tecnologiazero.TecnologiaZeroApplication
+
+7. Abrir en el navegador:
+   http://localhost:8081
+
+ACCESO
+- Si no existen usuarios, crear el primer administrador.
+- Si ya existe una cuenta, iniciar sesión.
+- Las contraseñas se protegen mediante BCrypt.
+
+BASE DE DATOS
+Nombre: tecnologia_zero
+
+createDatabaseIfNotExist=true permite crear la base
+si el usuario configurado tiene permisos.
+
+spring.jpa.hibernate.ddl-auto=update permite a Hibernate
+actualizar la estructura de las tablas.
+
+INTERFAZ WEB
+El proyecto incluye HTML, CSS y JavaScript en:
+src/main/resources/static/
+
+Dispone de acceso, alumnos, cursos, matrículas y pagos.
+
+ENDPOINTS PRINCIPALES
+GET/POST    /api/alumnos
+GET/POST    /api/cursos
+GET/POST    /api/matriculas
+GET/POST    /api/pagos
+POST        /api/auth/login
+POST        /api/auth/registrar-admin
+POST        /api/auth/salir
+GET         /api/auth/estado
+GET         /api/reportes/resumen
+GET         /api/reportes/alumnos/excel
+
+EXPORTACIÓN A EXCEL
+Con la sesión iniciada, abrir:
+http://localhost:8081/api/reportes/alumnos/excel
+
+Se descargará el archivo alumnos.xlsx.
+
+NOTAS
+- Editar los archivos originales dentro de src/main/.
+- target contiene archivos generados durante la compilación.
+- También puede abrirse como proyecto Maven en IntelliJ IDEA.
+- Consultar README.txt para la descripción completa.

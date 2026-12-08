@@ -1,0 +1,35 @@
+TECNOLOGÍA ZERO — MEJORAS IMPLEMENTADAS
+
+1. Acceso mediante usuario y contraseña.
+2. Contraseñas protegidas mediante BCrypt.
+3. Sesión de usuario y filtro de acceso a la API.
+4. Registro, búsqueda, edición y desactivación de alumnos.
+5. Registro y edición de cursos.
+6. Validación de matrículas duplicadas y cupos disponibles.
+7. Precio pactado guardado al registrar cada matrícula.
+8. Cálculo del saldo mediante el precio pactado menos los pagos.
+9. Validación de pagos mayores que cero y no superiores al saldo.
+10. Exportación de alumnos a Excel mediante Apache POI.
+11. Validaciones mediante Google Guava.
+12. Limpieza de textos mediante Apache Commons Lang.
+13. Registro de operaciones mediante SLF4J y Logback.
+
+EJECUCIÓN
+
+- Abrir la carpeta del proyecto en IntelliJ IDEA.
+- Utilizar JDK 17 y sincronizar Maven.
+- Configurar la conexión a MySQL en:
+  src/main/resources/application.properties
+- Iniciar MySQL y ejecutar TecnologiaZeroApplication.
+- Abrir http://localhost:8081
+- Crear el primer administrador si todavía no existen usuarios.
+
+CONSIDERACIONES
+
+- Las matrículas sin costo pactado necesitan completar
+  el importe original antes de registrar pagos.
+- Queda pendiente validar operaciones simultáneas
+  de cupos y pagos.
+- Antes de publicar, retirar las credenciales del código
+  y revisar la configuración de seguridad del servidor.
+- Consultar README.txt para las instrucciones completas.

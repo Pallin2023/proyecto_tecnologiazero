@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tecnología Zero</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="acceso" class="acceso"><form id="loginForm">
+  <img src="imagenes/logo_2025.png" width="150" style="display: block;margin: auto">
+  <h1>Tecnología Zero</h1><p id="ayudaAcceso">Inicia sesión</p>
+  <input id="usuarioLogin" placeholder="Usuario" required>
+  <input id="claveLogin" type="password" placeholder="Contraseña" required>
+  <button id="entrar">Ingresar</button><p id="mensajeAcceso" role="alert"></p>
+</form>
+</div>
+<div id="sistema" hidden><aside>
+  <h2>Tecnología Zero</h2>
+  <img src="imagenes/logo_2025.png" width="150">
+  <button onclick="mostrar('inicio')">Inicio</button>
+  <button onclick="mostrar('alumnos')">Alumnos</button>
+  <button onclick="mostrar('cursos')">Cursos</button>
+  <button onclick="mostrar('matriculas')">Matrículas</button>
+  <button onclick="mostrar('pagos')">Pagos</button>
+<button id="cerrarSesion" type="button">Cerrar sesión</button></aside>
+
+<main>
+<section id="inicio" class="seccion activa">
+  <h1>Sistema de Gestión de Matrículas y Cursos</h1>
+  <p>Panel administrativo</p>
+  <div class="cards">
+    <div class="card"><span>Alumnos</span><b id="ra">0</b></div>
+    <div class="card"><span>Cursos</span><b id="rc">0</b></div>
+    <div class="card"><span>Matrículas</span><b id="rm">0</b></div>
+    <div class="card"><span>Pagos</span><b id="rp">0</b></div>
+  </div>
+</section>
+
+<section id="alumnos" class="seccion">
+  <h1>Alumnos</h1>
+  <input id="buscarAlumno" placeholder="Buscar por DNI o nombre"><form id="fa">
+    <input type="hidden" id="alumnoEdit"><input id="dni" placeholder="DNI" maxlength="8" required>
+    <input id="nombres" placeholder="Nombres" required>
+    <input id="correo" type="email" placeholder="Correo" required>
+    <input id="telefono" placeholder="Teléfono">
+    <button id="botonAlumno">Registrar alumno</button><button type="button" id="cancelarAlumno">Cancelar edición</button>
+  </form>
+  <table><thead><tr><th>ID</th><th>DNI</th><th>Nombres</th><th>Correo</th><th>Estado</th><th>Acciones</th></tr></thead><tbody id="ta"></tbody></table>
+</section>
+
+<section id="cursos" class="seccion">
+  <h1>Cursos</h1>
+  <form id="fc"><input type="hidden" id="cursoEdit">
+    <input id="cnombre" placeholder="Nombre del curso" required>
+    <input id="chorario" placeholder="Horario">
+    <input id="ccosto" type="number" step="0.01" placeholder="Costo" required>
+    <input id="ccupos" type="number" min="1" placeholder="Cupos" required>
+    <button id="botonCurso">Registrar curso</button><button type="button" id="cancelarCurso">Cancelar edición</button>
+  </form>
+  <table><thead><tr><th>ID</th><th>Curso</th><th>Horario</th><th>Costo</th><th>Cupos</th><th>Acciones</th></tr></thead><tbody id="tc"></tbody></table>
+</section>
+
+<section id="matriculas" class="seccion">
+  <h1>Matrículas</h1>
+  <form id="fm">
+    <select id="malumno" required></select>
+    <select id="mcurso" required></select>
+    <button>Registrar matrícula</button>
+  </form>
+  <table><thead><tr><th>ID</th><th>Alumno</th><th>Curso</th><th>Estado</th></tr></thead><tbody id="tm"></tbody></table>
+</section>
+
+<section id="pagos" class="seccion">
+  <h1>Pagos</h1>
+  <form id="fp">
+    <select id="pmatricula" required></select>
+    <input id="pmonto" type="number" step="0.01" placeholder="Monto" required>
+    <button>Registrar pago</button>
+  </form>
+  <table><thead><tr><th>ID</th><th>Matrícula</th><th>Monto</th><th>Estado</th></tr></thead><tbody id="tp"></tbody></table>
+</section>
+<p id="aviso" role="status"></p></main></div>
+<script src="app.js"></script>
+</body>
+</html>
